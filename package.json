@@ -6,7 +6,7 @@
   "types": "./dist/convertapi.d.ts",
   "type": "module",
   "devDependencies": {
-    "typescript": "~7.0.2"
+    "typescript": "~7.1.2"
   },
   "publishConfig": {
     "access": "public"
